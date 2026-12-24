@@ -1,0 +1,1 @@
+A commit records a snapshot of my project files with a message, author and date.
